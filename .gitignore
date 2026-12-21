@@ -1,0 +1,86 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.xdv
+/*.pdf
+/build/
+dist/
+.ci-fontcheck/
+
+# Allow vector PDF figures inside figures/
+!figures/**/*.pdf
+
+# Datasets, raw video, and archives (stored outside this repo in data/ or on Hugging Face)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+*.parquet
+*.h5
+*.hdf5
+*.npy
+*.npz
+data/
+datasets/
+raw/
+frames/
+labels/
+
+# Model checkpoints, weights, and experiment runs (stored outside this repo in experiments/)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.weights
+*.pkl
+*.pickle
+checkpoints/
+weights/
+runs/
+outputs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Python / Conda / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.conda/
+.ipynb_checkpoints/
+
+# Local secrets and environment files
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
