@@ -104,7 +104,7 @@ Videos close in time and place form groups: a video joins a group if it starts n
 
 ## Labelling
 
-310 key frames spread evenly in time were selected for labelling; 5 were excluded for strong blur, and 305 were labelled. Labelling had two stages. Draft masks were produced programmatically: the segmentation model SAM 2 outlined regions from given point prompts, region classes were assigned from the appearance of the frame, and in some frames the border between two surface types was drawn by a brightness threshold. Each draft was then checked by the author and corrected where necessary (302 frames, `label_source = prelabel_corrected`). Three test frames were labelled by the author by hand with interactive SAM 2 (`label_source = manual`).
+310 key frames spread evenly in time were selected for labelling; 5 were excluded for strong blur, and 305 were labelled. Labelling had two stages. Draft masks were produced programmatically: regions were given as polygons or outlined by the segmentation model SAM 2 from point and box prompts, region classes were assigned from the appearance of the frame, and in some frames the border between two surface types was drawn by a brightness threshold. Each draft was then checked by the author and corrected where necessary (302 frames, `label_source = prelabel_corrected`). Three test frames were labelled by the author by hand with interactive SAM 2 (`label_source = manual`).
 
 | Source | train | validation | test |
 |---|---|---|---|
