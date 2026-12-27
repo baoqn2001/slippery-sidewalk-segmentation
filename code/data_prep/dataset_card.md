@@ -31,7 +31,7 @@ configs:
 
 Semantic segmentation of winter sidewalk surfaces in Moscow: **glossy surface** (ice or water), **slush**, **snow** and **bare pavement**. The images are frames of walking videos taken with a handheld smartphone in daylight, at twilight and in the evening under street lighting. Each key frame comes with four neighbouring frames and a **specular reflection map S** computed from them.
 
-The dataset accompanies the article «Сегментация скользких участков и снежной каши на тротуарах с использованием признака зеркального отражения» (*Segmentation of slippery areas and slush on sidewalks using a specular reflection feature*, NUST MISIS, 2026). Code and article: <https://github.com/baoqn2001/slippery-sidewalk-segmentation>.
+The dataset accompanies the article «Влияние признака зеркального отражения на качество сегментации зимнего покрытия тротуаров» (*Effect of a specular reflection feature on the quality of winter sidewalk surface segmentation*, NUST MISIS, 2026). Code and article: <https://github.com/baoqn2001/slippery-sidewalk-segmentation>.
 
 ## Contents
 
