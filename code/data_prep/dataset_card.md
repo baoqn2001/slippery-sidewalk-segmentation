@@ -122,7 +122,7 @@ The map uses a known property of reflection: the brightness of a diffuse surface
 - With gain compensation for automatic exposure, S′ = d / (m + α‖∇L‖ + ε), where m and d are the mean and standard deviation of the aligned luminances at a pixel, α = 2 and ε = 1. The map is smoothed with a Gaussian of 2 px and mapped to [0, 1] by its 1st and 99th percentiles over the lower 60 % of the frame.
 - PNG value / 65535 gives S in [0, 1]. The unnormalised value is S·(s_p99 − s_p01) + s_p01 with the percentiles in `specular/frames.csv` (values above the 99th percentile are clipped).
 
-S is not a glossy-surface detector by itself. It is also high on vertical objects (poles, people, cars), which are off the pavement plane and shift by parallax, and per-frame normalisation raises the background level on frames without glossy areas.
+S is not a glossy-surface detector by itself. It is also high on vertical objects (poles, people, cars), which are off the pavement plane and shift by parallax.
 
 ## Anonymisation
 
